@@ -36,7 +36,8 @@ This project is an interactive Excel dashboard created to analyze hotel booking 
 - Continue improving room allocation efficiency.
 - Monitor guest preferences to enhance customer satisfaction.
 
-<img width="933" height="582" alt="Dash3" src="https://github.com/user-attachments/assets/c664f276-c69e-4755-8f62-75984d2c8821" />
+<img width="676" height="434" alt="d5" src="https://github.com/user-attachments/assets/61a5a6e8-81a8-4bf8-a354-a8ecf9121829" />
+
 
 
 📂 Dataset
