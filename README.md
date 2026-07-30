@@ -42,5 +42,5 @@ This project is an interactive Excel dashboard created to analyze hotel booking 
 📂 Dataset
 Hotel Booking Dataset (Excel)
 
-👤 Author
+👤 Created by--
 Faizan Ahmad Hussein
